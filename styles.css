@@ -1,0 +1,141 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-family);font-weight:400;font-synthesis:none;letter-spacing:var(--tracking);font-size:18px;line-height:var(--leading)}button,input{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:inherit;text-decoration:none}img{display:block;max-width:100%;height:auto}h1,h2,h3,p,figure{margin:0}h1,h2,h3{line-height:var(--leading);letter-spacing:var(--tracking);font-weight:500}h1{font-size:clamp(44px,4.45vw,72px)}h2{font-size:clamp(34px,4.1vw,64px)}h3{font-size:26px}p{line-height:var(--leading)}a,button{transition:background .2s,color .2s,transform .2s,box-shadow .2s}button{border:0}section{scroll-margin-top:24px}.sr-only,.skip-link:not(:focus){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}.skip-link:focus{position:fixed;z-index:20;background:white;padding:12px}
+.site-header{max-width:1600px;margin:auto;padding:22px 26px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:5}.brand{width:146px;display:block}.brand img{width:100%;height:auto}.site-header nav{display:flex;align-items:center;gap:24px}.site-header nav>a{font-size:14px;font-weight:500;text-transform:uppercase;position:relative}.site-header nav>a:after{content:"";position:absolute;height:2px;background:var(--orange);left:0;right:100%;bottom:-5px;transition:right .2s}.site-header nav>a:hover:after,.site-header nav>a.active:after{right:0}.menu-toggle{display:none}.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--orange);color:var(--ink);font-size:17px;font-weight:700;text-transform:uppercase;line-height:var(--leading);padding:18px 20px;border-radius:8px;min-height:54px;white-space:nowrap}.button:hover{background:#f4a72e;transform:translateY(-2px);box-shadow:0 6px 16px #e3911624}.button img{flex:0 0 28px}.button-soft{background:#f5e3c5;color:#9b5700;font-size:14px;font-weight:500}.button-soft:hover{background:#f0d09e}
+.hero{display:grid;grid-template-columns:1fr 1fr;max-width:1600px;margin:auto;padding:64px 24px 0;position:relative}.hero-copy{align-self:center;padding:0 40px 80px 24px}.hero-copy p{max-width:600px;margin:26px 0 24px}.hero-visual{align-self:end;min-width:0}.hero-students{width:100%;margin:0 auto}.stats{display:grid;grid-template-columns:repeat(3,1fr);background:#e9e9e9;border-radius:24px 0 0 0;margin-right:-24px;padding:22px 10px 22px 20px;gap:12px}.stats>div{min-width:0}.stats img{margin-bottom:32px}.stats span{display:block;font-size:clamp(14px,1.65vw,24px);letter-spacing:var(--tracking)}.stats strong{display:block;font-size:clamp(24px,2.75vw,40px);line-height:var(--leading);letter-spacing:var(--tracking)}.subject-strip{background:var(--ink);color:#f6f6f6;display:grid;grid-template-columns:repeat(4,1fr);padding:30px 24px;gap:20px}.subject-strip a{display:flex;align-items:center;justify-content:center;gap:18px;font-size:22px;border-right:3px solid #303030;line-height:var(--leading)}.subject-strip a:last-child{border:0}.subject-strip a:hover{color:var(--teal)}.subject-symbol{font-size:26px}.blue{color:#3978e2}.violet{color:#9762df}.teal{color:var(--teal)}.pink{color:#d43c9e}
+.section-pad{padding:72px 24px}.content-width{max-width:var(--content-width);margin-inline:auto}.section-heading{text-align:center;max-width:900px;margin:0 auto 44px}.section-heading p{max-width:800px;margin:24px auto 0;color:var(--muted)}.benefits{background:var(--purple);color:#fff;position:relative;overflow:hidden}.benefits .section-heading{position:relative}.benefits em{font-style:normal;color:var(--teal)}.benefits .section-heading p{color:#c3b7d6}.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;position:relative}.benefit-card{border-radius:var(--radius);background:#f2f2f2;color:var(--ink);padding:16px;transition:transform .25s}.benefit-card:hover{transform:translateY(-5px)}.icon-bar{background:linear-gradient(100deg,#6824d7,#b28ae4);padding:8px;border-radius:16px;margin-bottom:48px}.benefit-card h3{margin-bottom:12px}.benefit-card p{color:var(--muted);font-size:18px;line-height:var(--leading)}
+.feature-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);width:100%}.feature-media{aspect-ratio:1;overflow:hidden;position:relative;align-self:start;border-bottom-right-radius:24px}.feature-image{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.feature-reverse .feature-media{border-radius:24px 0 0 0}.feature-copy{align-self:center;padding:48px 40px}.feature-copy h2{font-size:clamp(32px,3.25vw,48px)}.feature-copy p{margin:24px 0}.testimonials{background:#e2f3ef}.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.quote-card{position:relative;background:#d3e9e4;border-radius:var(--radius);padding:120px 24px 28px;overflow:hidden;display:flex;flex-direction:column}.quotation{position:absolute;right:0;top:0}.quote-card blockquote{margin:0 0 28px;font-size:19px;font-weight:400;line-height:var(--leading);flex:1}.quote-card figcaption{display:flex;align-items:center;gap:14px;font-size:16px}.avatar{width:46px;height:46px;display:grid;place-items:center;flex-shrink:0;background:#baa4df;color:var(--purple);border-radius:50% 50% 6px 50%;font-weight:700}.quote-card:nth-child(2) .avatar{background:#91d4c5}.quote-card:nth-child(3) .avatar{background:#ebc78d}.quote-card small{display:block;color:#596d68;margin-top:4px;font-size:14px}
+.pricing .section-heading{margin-bottom:56px}.pricing-layout{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.plan-benefits h3{font-size:24px;margin-bottom:28px}.plan-benefits ul{list-style:none;padding:0;margin:0;display:grid;gap:20px}.plan-benefits li{background:url('assets/check%20icon%20%20purple.svg') no-repeat left top;padding-left:46px;font-size:17px;min-height:28px}.price-card{background:white;border-radius:var(--radius);padding:18px}.tabs{display:flex;gap:4px;align-items:center}.tabs button{background:transparent;color:var(--muted);padding:12px 16px;border-radius:16px;font-size:22px}.tabs button:hover{color:var(--violet);background:#f5f2fa}.tabs button.selected{background:#f6f6f6;color:var(--violet)}.tabs small{font-size:11px;display:inline-block;background:#e3f4ed;border-radius:5px;color:#226c56;padding:3px;vertical-align:middle}.discount-form{display:flex;align-items:center;gap:12px;border-bottom:1px solid #eee;margin-top:40px;padding-bottom:16px}.discount-form input{min-width:0;width:100%;border:0;background:transparent;padding:12px 0;font-size:16px}.discount-form .button{padding:12px;min-height:44px}.form-message{min-height:30px;font-size:13px;color:#7446ad;padding-top:4px}.price-card h3{font-size:24px}.order-summary{font-size:16px;margin:18px 0 24px}.order-summary div{display:flex;justify-content:space-between;gap:16px;margin:12px 0}.order-summary dd{margin:0}.total-box{background:#f6f6f6;border-radius:18px;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:16px}.total-box strong{font-size:clamp(28px,3vw,44px);letter-spacing:var(--tracking)}.total-box p{font-size:13px;margin-top:8px}.total-box .button{font-size:14px;padding:16px}
+.lessons{background:var(--purple);color:white;text-align:center}.lessons .section-heading p{color:#c3b7d6}.lesson-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}.lesson-chips button{border:2px solid var(--teal);background:transparent;color:white;border-radius:100px;padding:13px 24px;font-size:21px}.lesson-chips button:hover,.lesson-chips button.selected{background:var(--teal);color:var(--purple)}.lesson-description{margin:26px auto 16px;max-width:680px;min-height:28px;color:#ddd3ee}.text-link{font-weight:700;color:var(--orange)}.text-link:hover{color:#f2b34f}.articles .section-heading{margin-bottom:28px}.article-tabs{justify-content:center;margin-bottom:28px}.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.article-card{background:#fff;border:2px solid transparent;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,transform .2s}.article-card:hover{border-color:var(--violet);transform:translateY(-4px)}.article-banner{min-height:150px;position:relative;overflow:hidden;background:#dac7f3;padding:22px;display:flex;align-items:flex-end;color:#3d1a73}.article-card:nth-child(2) .article-banner{background:#b2e9df;color:#156859}.article-card:nth-child(3) .article-banner{background:#f6dbaa;color:#825010}.article-banner:after{content:"";position:absolute;width:180px;height:180px;border:25px solid #ffffff40;border-radius:50%;right:-40px;top:-65px}.article-banner span{font-size:15px;letter-spacing:var(--tracking);text-transform:uppercase;font-weight:700;z-index:1}.article-body{padding:20px;display:flex;flex:1;flex-direction:column;align-items:flex-start}.article-body h3{font-size:25px;margin-bottom:14px}.article-meta{font-size:13px;color:#626262;background:#f2f2f2;border-radius:100px;padding:5px 12px;margin-bottom:14px}.article-body p{font-size:16px;color:var(--muted);margin-bottom:24px;flex:1}.button-outline{background:transparent;border:2px solid var(--orange);font-size:15px;padding:13px 18px}.button-outline:hover{background:#fff2dd}
+footer{background:#050505;color:#f2f2f2;padding:32px 24px 0;overflow:hidden}.contact-top{max-width:1440px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}.contact-top h2{font-size:48px;padding:24px}.social-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.social{display:flex;align-items:center;justify-content:space-between;gap:14px;border:2px solid var(--orange);border-radius:16px;padding:14px;min-width:0;font-size:23px;line-height:var(--leading)}.social>span:not(.social-icon){min-width:0}.social small{display:block;font-size:16px;color:#b1b1b1;margin-top:14px;overflow-wrap:anywhere}.social-icon{background:var(--orange);padding:18px;border-radius:8px;flex-shrink:0}.footer-links{max-width:1392px;margin:64px auto 100px;display:grid;grid-template-columns:1fr 1fr 1fr 2fr;gap:36px}.footer-links h3{font-size:18px;letter-spacing:var(--tracking);font-weight:500;margin-bottom:22px}.footer-links a{display:block;font-size:17px;color:#aaa;margin:16px 0}.footer-links a:hover{color:var(--orange)}.footer-links p{font-size:18px;color:#aaa}.footer-links .text-link{color:var(--orange)}.location img{margin-bottom:20px}.footer-wordmark-clip{position:relative;width:calc(100% + 48px);margin-inline:-24px;aspect-ratio:1440 / 256;overflow:hidden}.footer-wordmark{position:absolute;top:0;left:-10%;width:120%;max-width:none;margin:0}
+dialog{border:0;border-radius:24px;padding:48px 32px 32px;max-width:600px;width:calc(100% - 32px);color:var(--ink);box-shadow:0 24px 80px #0004}dialog::backdrop{background:#1b0c35b8;backdrop-filter:blur(5px)}.dialog-close{position:absolute;top:8px;right:12px;background:transparent;font-size:32px;line-height:var(--leading);padding:8px;color:var(--ink)}dialog h2{font-size:36px;margin-bottom:20px}dialog p{margin-bottom:20px}dialog label{display:block;font-size:16px;margin:16px 0 6px}dialog input{width:100%;border:1px solid #bbb;border-radius:8px;padding:12px;margin-bottom:16px}dialog .dialog-note{font-size:14px;color:var(--muted)}
+@media(min-width:1600px){.hero{padding-top:100px}.hero-copy{padding-bottom:140px}.stats{margin-right:0}.section-pad{padding-block:88px}}
+@media(max-width:1100px){.site-header nav{gap:16px}.hero{padding-top:50px}.hero-copy{padding:0 24px 48px 12px}.hero-copy p{font-size:16px}.stats{padding-left:16px}.stats img{margin-bottom:20px}.subject-strip a{font-size:18px;gap:12px}.section-pad{padding:60px 24px}.benefit-card h3{font-size:23px}.benefit-card p{font-size:16px}.feature-copy{padding:32px}.feature-copy p{font-size:16px}.quote-card{padding:110px 20px 24px}.quote-card blockquote{font-size:17px}.pricing-layout{gap:28px}.total-box{flex-wrap:wrap}.social{font-size:19px;padding:10px;gap:10px}.social-icon{padding:12px}.social small{font-size:13px}.contact-top h2{font-size:40px}.footer-links{gap:24px}.article-body h3{font-size:22px}}
+@media(max-width:760px){.site-header{padding:20px}.brand{width:124px}.brand img{width:124px}.menu-toggle{display:flex;gap:14px;align-items:center;padding:9px 12px;border:1px solid #d7d7d7;border-radius:8px;background:var(--paper);font-size:15px}.site-header nav{display:none;position:absolute;top:76px;left:16px;right:16px;padding:24px;background:white;box-shadow:0 12px 40px #29174720;border-radius:16px;align-items:stretch;gap:20px}.site-header nav.open{display:flex;flex-direction:column}.site-header nav>a{align-self:flex-start}.hero{grid-template-columns:1fr;padding:32px 20px 0;gap:40px}.hero-copy{padding:24px 0 0;max-width:580px}.hero-copy h1{font-size:clamp(40px,7.5vw,58px)}.hero-copy p{font-size:17px;margin:20px 0 24px;max-width:500px}.hero-visual{width:100%;max-width:590px;justify-self:center}.stats{margin:0 -20px;border-radius:20px 20px 0 0;padding:20px;gap:16px}.stats span{font-size:15px}.stats strong{font-size:30px}.stats img{width:36px;margin-bottom:20px}.subject-strip{grid-template-columns:1fr 1fr;padding:24px 16px;row-gap:24px;column-gap:8px}.subject-strip a{font-size:16px;justify-content:flex-start;padding-left:12px;gap:12px}.subject-strip a:nth-child(2){border:0}.subject-symbol{font-size:22px}.section-pad{padding:48px 20px}.section-heading{margin-bottom:32px}.section-heading h2{font-size:38px}.section-heading p{font-size:16px;margin-top:20px}.benefit-grid{grid-template-columns:1fr;gap:16px;max-width:540px}.benefit-card{padding:16px 20px 24px}.icon-bar{margin-bottom:24px}.benefit-card h3{font-size:26px}.benefit-card p{font-size:17px}.feature-row{grid-template-columns:1fr}.feature-copy{padding:40px 24px 48px}.feature-copy h2{font-size:36px}.feature-copy p{font-size:17px}.feature-reverse .feature-media{grid-row:1}.testimonial-grid{grid-template-columns:1fr;max-width:540px}.quote-card{padding:86px 24px 28px}.quote-card .quotation{width:120px}.quote-card blockquote{font-size:18px}.pricing .section-heading{margin-bottom:32px}.pricing-layout{grid-template-columns:1fr;gap:36px;max-width:560px}.plan-benefits h3{font-size:23px}.plan-benefits li{font-size:16px;padding-left:40px}.price-card{padding:16px}.tabs button{font-size:19px;padding:12px}.discount-form{margin-top:28px}.total-box strong{font-size:34px}.total-box{gap:14px}.lesson-chips{gap:10px}.lesson-chips button{font-size:17px;padding:11px 17px}.lesson-description{font-size:16px}.article-grid{grid-template-columns:1fr;max-width:540px}.article-banner{min-height:130px}.article-body h3{font-size:26px}.article-tabs{gap:0}.article-tabs button{font-size:18px;padding:12px}.contact-top{grid-template-columns:1fr;gap:24px}.contact-top h2{padding:16px 0;font-size:40px}.social-grid{gap:12px}.social{font-size:18px;padding:12px;flex-wrap:wrap}.social small{font-size:13px;margin-top:10px}.social-icon{padding:10px}.social-icon img{width:26px}.footer-links{grid-template-columns:1fr 1fr;gap:28px;margin:48px 0 64px}.footer-links .location{grid-column:1/-1;max-width:500px}.footer-wordmark-clip{width:calc(100% + 40px);margin-inline:-20px}footer{padding-inline:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.motion-ready .reveal{opacity:1;transform:none}}
+
+/* Supplied subject and CTA artwork. */
+.subject-icon{width:28px;height:28px;flex:0 0 28px}.button img{width:28px;height:28px;object-fit:contain;filter:brightness(0)}.button-soft img{width:20px;height:20px;flex-basis:20px;filter:brightness(.55)}.footer-links .text-link{display:inline-flex;align-items:center;gap:8px}.footer-links .text-link img{width:28px;height:28px}.lessons>.button{margin-top:8px}
+
+/* Typography roles: Mittel headlines, Regular body, Fett buttons. */
+h1,h2,h3,.stats strong,.total-box strong{font-weight:var(--weight-mittel)}button,.button,.button-soft{font-weight:var(--weight-fett)}
+
+/* Keep feature copy aligned with the shared content container. */
+@media(min-width:761px){
+  .feature-row{container-type:inline-size}
+  .feature-copy{min-width:0;padding-inline:40px max(24px,calc((100cqw - var(--content-width))/2))}
+  .feature-reverse .feature-copy{padding-inline:max(24px,calc((100cqw - var(--content-width))/2)) 40px}
+}
+
+/* Supplied corner artwork for the education benefits section. */
+.benefits{background-image:url("assets/top%20left.svg"),url("assets/right%20bottom.svg");background-position:left top,right bottom;background-size:min(345px,40vw) auto;background-repeat:no-repeat}
+
+/* Social cards share the same resting and interactive states. */
+.social{background:transparent}
+.social-icon{transition:background .2s}
+.social small{transition:color .2s}
+.social:hover{background:var(--orange);color:#050505}
+.social:hover .social-icon{background:#050505}
+.social:hover small{color:#6b440b}
+
+/* Optical alignment for Apfel labels and the supplied arrow artwork. */
+.button,.text-link{display:inline-flex;align-items:center;justify-content:center}
+.control-label{display:block;position:relative;top:.04em;line-height:var(--leading)}
+.button>img,.text-link>img{display:block;align-self:center;flex-shrink:0;margin:0;transform:translateY(-.03em)}
+.footer-links .text-link>img{margin:0}
+
+/* Anchor the decorative rings to the logo at every breakpoint. */
+body{isolation:isolate;overflow-x:clip}
+.site-header{z-index:auto}
+.site-header nav,.menu-toggle{z-index:5}
+.site-header nav{position:relative}
+.brand{position:relative}
+.brand::before{content:"";position:absolute;left:50%;top:50%;width:600px;height:600px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,transparent 0 90px,#e9e9e9 90px 130px,transparent 130px 175px,#e9e9e9 175px 215px,transparent 215px 260px,#e9e9e9 260px 300px);pointer-events:none;z-index:-1}
+@media(max-width:760px){.site-header nav{position:absolute}}
+
+@media(max-width:760px){
+  .brand::before{transform:translate(-50%,-50%) scale(.7);background:radial-gradient(circle,transparent 0 100px,#e9e9e9 100px 140px,transparent 140px 185px,#e9e9e9 185px 225px,transparent 225px 270px,#e9e9e9 270px 300px)}
+}
+
+.brand::before{opacity:.5}
+
+/* Extend only the statistics background to the viewport's right edge. */
+.stats{position:relative;isolation:isolate;border-radius:0;background:transparent}
+.stats::before{content:"";position:absolute;inset:0;z-index:-1;background:#e9e9e9;box-shadow:0 0 0 100vmax #e9e9e9;clip-path:inset(0 -100vmax 0 0);pointer-events:none}
+
+/* Primary CTA: a single clipped layer reverses all colors as it sweeps in. */
+.button{position:relative;isolation:isolate;overflow:hidden}
+.button:not(.button-outline):not(.button-soft):hover{background:var(--orange);color:var(--ink);transform:translateY(-3px);box-shadow:0 8px 20px #18181826}
+.button-sweep{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:inherit;padding:inherit;border-radius:inherit;background:var(--button-hover-bg,var(--ink));color:var(--orange);clip-path:inset(0 100% 0 0);transition:clip-path .4s cubic-bezier(.22,.61,.36,1);pointer-events:none}
+.button .button-sweep img{filter:none;flex-shrink:0;margin:0;transform:translateY(-.03em)}
+.button:hover .button-sweep{clip-path:inset(0 0 0 0)}
+
+/* Secondary CTA: transparent outline at rest, orange with white artwork on hover. */
+.benefits,.lessons,footer{--secondary-ink:#fff;--secondary-icon-filter:brightness(0) invert(1)}
+.button.button-outline,.button.button-soft{border:2px solid var(--orange);background:transparent;color:var(--secondary-ink,var(--ink));transition:background .25s,color .25s,transform .25s,box-shadow .25s}
+.button.button-outline>img,.button.button-soft>img{filter:var(--secondary-icon-filter,brightness(0));transition:filter .25s}
+.button.button-outline:hover,.button.button-soft:hover{background:var(--orange);color:#fff;transform:translateY(-3px);box-shadow:0 8px 20px #18181826}
+.button.button-outline:hover>img,.button.button-soft:hover>img{filter:brightness(0) invert(1)}
+@media(prefers-reduced-motion:reduce){.button:hover{transform:none!important}}
+
+/* One animated underline spans the label, gap, and arrow. */
+.text-link{position:relative;text-decoration:none}
+.text-link:hover{text-decoration:none}
+.text-link::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left center;transition:transform .3s ease;pointer-events:none}
+.text-link:hover::after{transform:scaleX(1)}
+
+/* Shared motion language: soft entrances, deliberate exits, fluid interactions. */
+a,button,.social-icon,.social small{transition-duration:var(--motion-hover);transition-timing-function:var(--ease-in-out)}
+.site-header nav>a:after{transition:right 550ms var(--ease-in-out)}
+.button-sweep{transition:clip-path 650ms var(--ease-in-out)}
+.button.button-outline,.button.button-soft{transition:background var(--motion-hover) var(--ease-in-out),color var(--motion-hover) var(--ease-in-out),transform 600ms var(--ease-out),box-shadow 600ms var(--ease-out)}
+.button.button-outline>img,.button.button-soft>img{transition:filter var(--motion-hover) var(--ease-in-out)}
+.text-link::after{transition:transform 550ms var(--ease-in-out)}
+.benefit-card,.article-card{transition:transform 650ms var(--ease-out),border-color 450ms var(--ease-in-out),box-shadow 650ms var(--ease-out)}
+.benefit-card:hover,.article-card:hover{box-shadow:0 18px 36px #18181814}
+.article-banner::after{transition:transform 900ms var(--ease-out)}
+.article-card:hover .article-banner::after{transform:translate(-8px,8px) scale(1.06)}
+.reveal{opacity:1}
+.motion-ready .reveal{opacity:0;translate:0 28px;transition:opacity 800ms var(--ease-out) var(--reveal-delay,0ms),translate var(--motion-enter) var(--ease-out) var(--reveal-delay,0ms),transform 650ms var(--ease-out),background var(--motion-hover) var(--ease-in-out),color var(--motion-hover) var(--ease-in-out),border-color var(--motion-hover) var(--ease-in-out),box-shadow 650ms var(--ease-out)}
+.motion-ready .reveal.visible{opacity:1;translate:0 0}
+.motion-ready .brand img,.motion-ready #navigation>.reveal{translate:0 -10px}
+.motion-ready .brand img.visible,.motion-ready #navigation>.visible{translate:0 0}
+.motion-ready .hero-students{--reveal-delay:160ms;translate:0 36px}
+.motion-ready .hero-students.visible{translate:0 0}
+.motion-ready .feature-media .feature-image{transform:scale(1.045);transition:transform 1500ms var(--ease-out)}
+.motion-ready .feature-media.visible .feature-image{transform:scale(1)}
+#total{display:block}
+@keyframes backdrop-enter{from{background:#1b0c3500;backdrop-filter:blur(0)}to{background:#1b0c35b8;backdrop-filter:blur(5px)}}
+@keyframes backdrop-exit{from{background:#1b0c35b8}to{background:#1b0c3500}}
+dialog[open]::backdrop{animation:backdrop-enter 500ms var(--ease-out) both}
+dialog.closing::backdrop{animation:backdrop-exit 280ms var(--ease-in) both}
+@media(max-width:760px){
+  .site-header nav{opacity:0;translate:0 -12px;transition:opacity 400ms var(--ease-in-out),translate 550ms var(--ease-out),display 550ms allow-discrete}
+  .site-header nav.open{opacity:1;translate:0 0}
+  @starting-style{.site-header nav.open{opacity:0;translate:0 -12px}}
+  .motion-ready .reveal{--motion-enter:850ms}
+}
+@media(prefers-reduced-motion:reduce){
+  .motion-ready .reveal,.motion-ready .reveal.visible{opacity:1;translate:none;transform:none}
+  .motion-ready .feature-media .feature-image{transform:none}
+  .benefit-card:hover,.article-card:hover,.article-card:hover .article-banner::after{transform:none}
+  .site-header nav.open{translate:none}
+}
+
+/* Keep keyboard operation without a separate focus ring or highlight state. */
+a:focus,button:focus,input:focus,dialog:focus{outline:none}
+
+/* Primary buttons use a light sweep when placed on a dark surface. */
+.benefits,.lessons,footer,[data-theme="dark"],.dark-card{--button-hover-bg:#fff}
+.benefit-card,.price-card,.article-card,dialog{--button-hover-bg:var(--ink)}
+
+/* Reserve the discount action's padding instead of letting the input squeeze it. */
+.discount-form input{flex:1 1 0;width:0}
+.discount-form .button{flex:0 0 auto;padding:12px 18px;min-height:48px;gap:10px}
+
+/* Surface utilities for shared controls on future pages. */
+[data-theme="dark"],.dark-card{--secondary-ink:#fff;--secondary-icon-filter:brightness(0) invert(1);--button-hover-bg:#fff}
+[data-theme="light"],.benefit-card,.price-card,.article-card{--secondary-ink:var(--ink);--secondary-icon-filter:brightness(0);--button-hover-bg:var(--ink)}
+
+/* Form controls inherit the approved typography, including tracking. */
+button,input,select,textarea{font-family:var(--font-family);letter-spacing:var(--tracking);line-height:var(--leading)}
+/* Keep the menu column layout throughout its discrete display exit. */
+@media(max-width:760px){.site-header nav{flex-direction:column;align-items:stretch}}

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The shared Eduno design system for Maulana Rifky’s website design portfolio.">
+  <title>Eduno Design System — Maulana Rifky</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styleguide.css">
+  <script src="components/ui.js" defer></script>
+  <script src="components/motion.js" defer></script>
+  <script src="styleguide.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Eduno homepage"><img src="assets/logo%20eduro.svg" alt="Eduno" width="146" height="32"></a>
+    <a class="text-link" href="index.html"><span class="control-label">View homepage</span><img src="assets/arrow%20%20button%20ic.svg" alt="" width="28" height="28"></a>
+  </header>
+  <main id="main">
+    <section class="section-pad guide-intro" aria-labelledby="guide-title">
+      <div class="content-width">
+        <p class="guide-eyebrow">Maulana Rifky · Design portfolio</p>
+        <h1 id="guide-title">One identity.<br>Room to grow.</h1>
+        <p class="guide-lead">The Eduno component reference. Shared foundations and reusable patterns for every next page.</p>
+        <div class="guide-actions"><a class="text-link" href="design.md">Read the design contract</a></div>
+      </div>
+    </section>
+    <section class="section-pad" aria-labelledby="foundations-title">
+      <div class="content-width">
+        <h2 id="foundations-title">Foundations</h2>
+        <p class="guide-section-note">Apfel Grotezk · Mittel headlines · Regular body · Fett buttons · 130% leading · 2% tracking</p>
+        <div class="guide-swatches" id="swatches"></div>
+      </div>
+    </section>
+    <section class="section-pad" aria-labelledby="actions-title">
+      <div class="content-width"><h2 id="actions-title">Atoms: actions</h2><p class="guide-section-note">Hover to compare the synchronized primary sweep, secondary fill, and full-width link underline.</p><div class="guide-actions" id="light-actions"></div></div>
+    </section>
+    <section class="section-pad guide-dark" data-theme="dark" aria-labelledby="dark-actions-title">
+      <div class="content-width"><h2 id="dark-actions-title">The same actions. A darker canvas.</h2><p class="guide-section-note">A white primary sweep and white secondary labels adapt to this surface.</p><div class="guide-actions" id="dark-actions"></div></div>
+    </section>
+    <section class="section-pad" aria-labelledby="metrics-title">
+      <div class="content-width"><h2 id="metrics-title">Small patterns. Shared meaning.</h2><p class="guide-section-note">Statistics and subject navigation use the original supplied artwork.</p><div class="stats" id="stat-examples" aria-label="Example Eduno statistics"></div></div>
+    </section>
+    <div class="subject-strip" id="subject-examples" aria-label="Explore homepage subjects"></div>
+    <section class="benefits section-pad" id="guide-benefits" aria-labelledby="guide-benefits-title"><div class="benefit-grid content-width" id="benefit-examples"></div></section>
+    <section class="testimonials section-pad" id="guide-quotes" aria-labelledby="guide-quotes-title"><div class="testimonial-grid content-width" id="quote-examples"></div></section>
+    <section class="articles section-pad" id="guide-articles" aria-labelledby="guide-articles-title"><div class="article-grid content-width" id="article-examples"></div></section>
+    <footer data-theme="dark">
+      <div class="content-width guide-contact"><h2>Stay connected.</h2><div class="social-grid" id="social-examples"></div><p>Eduno · A website design portfolio project by Maulana Rifky.</p></div>
+    </footer>
+  </main>
+</body>
+</html>
