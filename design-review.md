@@ -1,4 +1,4 @@
-# Shared design system — initial review
+# Shared design system: initial review
 
 Scope: extraction of homepage foundations, shared UI constructors, shared motion, documentation, and the live component reference. Reviewed against `design.md` on 13 December 2026.
 

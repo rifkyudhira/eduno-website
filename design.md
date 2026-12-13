@@ -36,6 +36,12 @@ Bright, welcoming education design: light editorial areas, deep purple feature s
 
 White cards and mint testimonial surfaces are existing secondary surfaces. Use `data-theme="dark"` on a new dark surface to adapt its controls. Use `data-theme="light"` or existing light card classes to reset controls inside a dark section.
 
+### Page metadata and writing
+
+Use `assets/favicon-eduno.png` as the favicon, Apple touch icon, and square social preview. Public page metadata uses the deployed origin `https://eduno-website.pages.dev`, with a unique title, description, canonical URL, Open Graph tags, and a summary social card. Keep the internal style guide `noindex, follow`. The sitemap lists public landing pages only. Structured data must describe the actual portfolio website without invented reviews, credentials, or production services.
+
+Do not use em dashes in titles, descriptions, or visible site copy. Use natural sentences, commas, or colons instead.
+
 ### Typography
 
 Self-host Apfel Grotezk from `assets/fonts/`. Do not add a font provider or synthesize weights.

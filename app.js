@@ -60,7 +60,7 @@ document.querySelector('#discount-form').addEventListener('submit', event => {
 
 const subjects = {
   'Math & Logic': 'Build a strong foundation in algebra, geometry, and logical reasoning.',
-  'Natural Sciences': 'Connect the dots in biology, chemistry, and physics — from everyday discoveries to quantum ideas.',
+  'Natural Sciences': 'Connect the dots in biology, chemistry, and physics, from everyday discoveries to quantum ideas.',
   'Social Sciences': 'Understand our world through Indonesian history, geography, and economics.',
   'Languages': 'Express yourself with confidence. Explore English grammar, literature, and Indonesian language skills.'
 };
